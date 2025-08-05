@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subir Archivos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Subir Archivos al Sistema</h1>
+    
+    <div class="card">
+      <div class="card-header">
+        <h2>Información del Sistema</h2>
+      </div>
+      <div class="card-body" id="systemInfo">
+        <p>Cargando información...</p>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-header">
+        <h2>Subir Archivo</h2>
+      </div>
+      <div class="card-body">
+        <form id="uploadForm">
+          <div class="form-group">
+            <label for="fileInput">Seleccione archivo:</label>
+            <input type="file" class="form-control" id="fileInput" required>
+          </div>
+          <button type="submit" class="btn-primary" id="submitBtn">
+            <span id="btnText">Subir Archivo</span>
+            <span id="spinner" class="spinner hidden"></span>
+          </button>
+        </form>
+        <div id="uploadResult" class="mt-3 hidden">
+          <div class="alert" id="resultAlert">
+            <span id="resultIcon"></span>
+            <span id="resultText"></span>
+          </div>
+          <div id="fileDetails" class="mt-2 hidden">
+            <p><strong>Nombre:</strong> <span id="fileName"></span></p>
+            <p><strong>Tamaño:</strong> <span id="fileSize"></span></p>
+            <p><strong>Espacio libre:</strong> <span id="freeSpace"></span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
